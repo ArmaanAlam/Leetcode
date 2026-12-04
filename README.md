@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ArmaanAlam/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/ArmaanAlam/Leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ArmaanAlam/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/ArmaanAlam/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/ArmaanAlam/Leetcode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0881-boats-to-save-people](https://github.com/ArmaanAlam/Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [1048-longest-string-chain](https://github.com/ArmaanAlam/Leetcode/tree/main/1048-longest-string-chain/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/ArmaanAlam/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
